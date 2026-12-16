@@ -9,7 +9,7 @@
 
 Using the Cleveland Heart Disease dataset (303 patients), this project tests whether maximum exercise heart rate differs between patients with and without heart disease, then fits logistic regression models to see whether it remains a predictor once age and sex are controlled for.
 
-📓 **[Analysis notebook](notebooks/heart_disease_analysis.ipynb)** · 🌐 **[Notebook with all outputs (HTML)](reports/heart_disease_analysis.html)**
+ **[Analysis notebook](notebooks/heart_disease_analysis.ipynb)** ·  **[Notebook with all outputs (HTML)](reports/heart_disease_analysis.html)**
 
 ---
 
